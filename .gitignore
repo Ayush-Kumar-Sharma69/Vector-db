@@ -1,3 +1,4 @@
+
 # Prerequisites
 *.d
 
@@ -22,7 +23,6 @@
 *.dylib
 *.dll
 *.so.*
-
 
 # Fortran module files
 *.mod
@@ -61,9 +61,12 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
+# Debug information files
 *.dwo
 
-# test output & cache
+# Test output & cache
 Testing/
 .cache/
+
+# IDE
+.vscode/
