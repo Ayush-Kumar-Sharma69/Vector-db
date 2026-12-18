@@ -104,4 +104,7 @@ enable_testing()
 
 add_test(NAME vector_record COMMAND test_vector_record)
 add_test(NAME vector_store COMMAND test_vector_store)
+set_tests_properties(vector_store PROPERTIES
+    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+)
 add_test(NAME distance_engine COMMAND test_distance_engine)
